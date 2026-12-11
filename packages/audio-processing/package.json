@@ -1,0 +1,17 @@
+{
+  "name": "@sargam/audio-processing",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:worklet": "esbuild src/worklets/autotune-worklet.ts --bundle --outfile=../../apps/web/public/autotune-worklet.js --format=esm --target=es2020"
+  },
+  "dependencies": {
+    "@sargam/shared-types": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "esbuild": "^0.20.0"
+  }
+}

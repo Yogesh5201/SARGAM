@@ -1,0 +1,16 @@
+{
+  "name": "@sargam/audio-core",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sargam/shared-types": "*",
+    "@sargam/midi-core": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

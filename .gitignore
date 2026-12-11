@@ -1,0 +1,20 @@
+node_modules
+dist
+.env
+.DS_Store
+
+# Added hygiene rules
+.env.*
+!.env.example
+*.db
+*.sqlite*
+*.zip
+.gradle/
+build/
+local.properties
+.idea/
+.kotlin/
+.next/
+__pycache__/
+venv/
+.venv/
